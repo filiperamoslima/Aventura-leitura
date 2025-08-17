@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aventura da Leitura - Floresta Encantada</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Tela de Boas-vindas -->
+        <div id="welcome-screen" class="screen active">
+            <div class="background-forest">
+                <div class="welcome-content">
+                    <h1 class="main-title">Aventura da Leitura</h1>
+                    <h2 class="subtitle">Floresta Encantada</h2>
+                    <div class="character-selection">
+                        <p class="instruction">Escolha seu personagem mágico:</p>
+                        <div class="characters">
+                            <div class="character" data-character="owl">
+                                <div class="character-icon">🦉</div>
+                                <span>Coruja Sábia</span>
+                            </div>
+                            <div class="character" data-character="fox">
+                                <div class="character-icon">🦊</div>
+                                <span>Raposa Esperta</span>
+                            </div>
+                            <div class="character" data-character="rabbit">
+                                <div class="character-icon">🐰</div>
+                                <span>Coelho Curioso</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button id="start-adventure" class="btn-primary" disabled>Começar Aventura</button>
+                    <button id="parents-area" class="btn-secondary">Área dos Pais</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tela de Seleção de Jogos -->
+        <div id="game-selection" class="screen">
+            <div class="background-forest">
+                <div class="game-selection-content">
+                    <div class="header">
+                        <h2>Escolha sua Aventura</h2>
+                        <div class="player-info">
+                            <div class="character-display">
+                                <span id="selected-character">🦉</span>
+                            </div>
+                            <div class="progress-info">
+                                <span>Pontos: <span id="player-points">0</span></span>
+                                <span>Nível: <span id="player-level">1</span></span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="games-grid">
+                        <div class="game-card" data-game="memory">
+                            <div class="game-icon">🃏</div>
+                            <h3>Jogo da Memória</h3>
+                            <p>Encontre as sílabas que formam palavras</p>
+                            <div class="difficulty-stars">
+                                <span class="star active">⭐</span>
+                                <span class="star">⭐</span>
+                                <span class="star">⭐</span>
+                            </div>
+                        </div>
+
+                        <div class="game-card" data-game="treasure-hunt">
+                            <div class="game-icon">🗺️</div>
+                            <h3>Caça ao Tesouro</h3>
+                            <p>Encontre letras escondidas na floresta</p>
+                            <div class="difficulty-stars">
+                                <span class="star active">⭐</span>
+                                <span class="star">⭐</span>
+                                <span class="star">⭐</span>
+                            </div>
+                        </div>
+
+                        <div class="game-card" data-game="word-builder">
+                            <div class="game-icon">🧩</div>
+                            <h3>Construtor de Palavras</h3>
+                            <p>Monte palavras arrastando sílabas</p>
+                            <div class="difficulty-stars">
+                                <span class="star active">⭐</span>
+                                <span class="star active">⭐</span>
+                                <span class="star">⭐</span>
+                            </div>
+                        </div>
+
+                        <div class="game-card" data-game="tracing">
+                            <div class="game-icon">✏️</div>
+                            <h3>Traçar Letras</h3>
+                            <p>Desenhe letras e sílabas mágicas</p>
+                            <div class="difficulty-stars">
+                                <span class="star active">⭐</span>
+                                <span class="star">⭐</span>
+                                <span class="star">⭐</span>
+                            </div>
+                        </div>
+
+                        <div class="game-card" data-game="rhymes">
+                            <div class="game-icon">🎵</div>
+                            <h3>Rimas Mágicas</h3>
+                            <p>Descubra palavras que rimam</p>
+                            <div class="difficulty-stars">
+                                <span class="star active">⭐</span>
+                                <span class="star active">⭐</span>
+                                <span class="star">⭐</span>
+                            </div>
+                        </div>
+
+                        <div class="game-card" data-game="storytelling">
+                            <div class="game-icon">📚</div>
+                            <h3>Histórias Interativas</h3>
+                            <p>Complete a história com palavras</p>
+                            <div class="difficulty-stars">
+                                <span class="star active">⭐</span>
+                                <span class="star active">⭐</span>
+                                <span class="star active">⭐</span>
+                            </div>
+                        </div>
+
+                        <div class="game-card" data-game="syllable-claps">
+                            <div class="game-icon">👏</div>
+                            <h3>Palmas das Sílabas</h3>
+                            <p>Bata palmas para cada sílaba</p>
+                            <div class="difficulty-stars">
+                                <span class="star active">⭐</span>
+                                <span class="star">⭐</span>
+                                <span class="star">⭐</span>
+                            </div>
+                        </div>
+
+                        <div class="game-card" data-game="themed-words">
+                            <div class="game-icon">🐾</div>
+                            <h3>Mundo dos Animais</h3>
+                            <p>Explore palavras sobre animais</p>
+                            <div class="difficulty-stars">
+                                <span class="star active">⭐</span>
+                                <span class="star active">⭐</span>
+                                <span class="star">⭐</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button id="back-to-welcome" class="btn-secondary">Voltar</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tela de Jogo -->
+        <div id="game-screen" class="screen">
+            <div class="game-header">
+                <button id="pause-game" class="btn-icon">⏸️</button>
+                <div class="game-info">
+                    <span id="current-game-title">Jogo</span>
+                    <div class="game-progress">
+                        <span>Pontos: <span id="game-points">0</span></span>
+                        <span id="game-timer" class="timer">⏱️ 0:00</span>
+                    </div>
+                </div>
+                <button id="exit-game" class="btn-icon">❌</button>
+            </div>
+            
+            <div id="game-content" class="game-content">
+                <!-- Conteúdo do jogo será carregado dinamicamente -->
+            </div>
+
+            <div id="feedback-overlay" class="feedback-overlay hidden">
+                <div class="feedback-content">
+                    <div id="feedback-icon" class="feedback-icon"></div>
+                    <div id="feedback-message" class="feedback-message"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tela dos Pais -->
+        <div id="parents-screen" class="screen">
+            <div class="parents-content">
+                <h2>Área dos Pais</h2>
+                
+                <div class="progress-section">
+                    <h3>Progresso da Criança</h3>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon">🎯</div>
+                            <div class="stat-info">
+                                <span class="stat-value" id="total-points">0</span>
+                                <span class="stat-label">Pontos Totais</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">🏆</div>
+                            <div class="stat-info">
+                                <span class="stat-value" id="current-level">1</span>
+                                <span class="stat-label">Nível Atual</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">🎮</div>
+                            <div class="stat-info">
+                                <span class="stat-value" id="games-played">0</span>
+                                <span class="stat-label">Jogos Jogados</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">⏰</div>
+                            <div class="stat-info">
+                                <span class="stat-value" id="time-played">0min</span>
+                                <span class="stat-label">Tempo Jogado</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="settings-section">
+                    <h3>Configurações</h3>
+                    <div class="settings-grid">
+                        <div class="setting-item">
+                            <label for="volume-control">Volume dos Sons:</label>
+                            <input type="range" id="volume-control" min="0" max="100" value="70">
+                            <span id="volume-value">70%</span>
+                        </div>
+                        <div class="setting-item">
+                            <label for="difficulty-level">Nível de Dificuldade Inicial:</label>
+                            <select id="difficulty-level">
+                                <option value="1">Fácil</option>
+                                <option value="2" selected>Médio</option>
+                                <option value="3">Difícil</option>
+                            </select>
+                        </div>
+                        <div class="setting-item">
+                            <label for="audio-instructions">Instruções em Áudio:</label>
+                            <input type="checkbox" id="audio-instructions" checked>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-section">
+                    <h3>Sobre a Aplicação</h3>
+                    <p>Esta aplicação foi desenvolvida para ajudar crianças de 5 anos a aprender a ler de forma lúdica e interativa. Baseada em técnicas comprovadas de alfabetização infantil, oferece uma experiência segura e educativa.</p>
+                    
+                    <h4>Dicas para os Pais:</h4>
+                    <ul>
+                        <li>Acompanhe o progresso regularmente</li>
+                        <li>Celebre as conquistas da criança</li>
+                        <li>Mantenha sessões de 15-20 minutos</li>
+                        <li>Incentive a prática diária</li>
+                        <li>Participe das atividades quando possível</li>
+                    </ul>
+                </div>
+
+                <button id="back-to-main" class="btn-primary">Voltar ao Jogo</button>
+            </div>
+        </div>
+
+        <!-- Menu de Pausa -->
+        <div id="pause-menu" class="modal hidden">
+            <div class="modal-content">
+                <h3>Jogo Pausado</h3>
+                <div class="pause-buttons">
+                    <button id="resume-game" class="btn-primary">Continuar</button>
+                    <button id="restart-game" class="btn-secondary">Reiniciar</button>
+                    <button id="quit-game" class="btn-secondary">Sair do Jogo</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/utils.js"></script>
+    <script src="js/audio.js"></script>
+    <script src="js/touch.js"></script>
+    <script src="js/game_memory.js"></script>
+    <script src="js/game_treasure_hunt.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
+

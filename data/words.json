@@ -1,0 +1,373 @@
+{
+  "syllables": {
+    "simple": [
+      "BA", "BE", "BI", "BO", "BU",
+      "CA", "CE", "CI", "CO", "CU",
+      "DA", "DE", "DI", "DO", "DU",
+      "FA", "FE", "FI", "FO", "FU",
+      "GA", "GE", "GI", "GO", "GU",
+      "LA", "LE", "LI", "LO", "LU",
+      "MA", "ME", "MI", "MO", "MU",
+      "NA", "NE", "NI", "NO", "NU",
+      "PA", "PE", "PI", "PO", "PU",
+      "RA", "RE", "RI", "RO", "RU",
+      "SA", "SE", "SI", "SO", "SU",
+      "TA", "TE", "TI", "TO", "TU",
+      "VA", "VE", "VI", "VO", "VU"
+    ],
+    "complex": [
+      "BRA", "BRE", "BRI", "BRO", "BRU",
+      "CRA", "CRE", "CRI", "CRO", "CRU",
+      "DRA", "DRE", "DRI", "DRO", "DRU",
+      "FRA", "FRE", "FRI", "FRO", "FRU",
+      "GRA", "GRE", "GRI", "GRO", "GRU",
+      "PRA", "PRE", "PRI", "PRO", "PRU",
+      "TRA", "TRE", "TRI", "TRO", "TRU"
+    ]
+  },
+  "words": {
+    "animals": [
+      {
+        "word": "GATO",
+        "syllables": ["GA", "TO"],
+        "pronunciation": "GA-TO",
+        "meaning": "Animal doméstico felino",
+        "icon": "🐱",
+        "difficulty": 1
+      },
+      {
+        "word": "PATO",
+        "syllables": ["PA", "TO"],
+        "pronunciation": "PA-TO",
+        "meaning": "Ave aquática",
+        "icon": "🦆",
+        "difficulty": 1
+      },
+      {
+        "word": "RATO",
+        "syllables": ["RA", "TO"],
+        "pronunciation": "RA-TO",
+        "meaning": "Pequeno roedor",
+        "icon": "🐭",
+        "difficulty": 1
+      },
+      {
+        "word": "BODE",
+        "syllables": ["BO", "DE"],
+        "pronunciation": "BO-DE",
+        "meaning": "Animal da fazenda",
+        "icon": "🐐",
+        "difficulty": 1
+      },
+      {
+        "word": "PEIXE",
+        "syllables": ["PEI", "XE"],
+        "pronunciation": "PEI-XE",
+        "meaning": "Animal aquático",
+        "icon": "🐟",
+        "difficulty": 2
+      },
+      {
+        "word": "CAVALO",
+        "syllables": ["CA", "VA", "LO"],
+        "pronunciation": "CA-VA-LO",
+        "meaning": "Animal de montaria",
+        "icon": "🐴",
+        "difficulty": 2
+      },
+      {
+        "word": "MACACO",
+        "syllables": ["MA", "CA", "CO"],
+        "pronunciation": "MA-CA-CO",
+        "meaning": "Primata brincalhão",
+        "icon": "🐵",
+        "difficulty": 2
+      },
+      {
+        "word": "ELEFANTE",
+        "syllables": ["E", "LE", "FAN", "TE"],
+        "pronunciation": "E-LE-FAN-TE",
+        "meaning": "Grande mamífero africano",
+        "icon": "🐘",
+        "difficulty": 3
+      },
+      {
+        "word": "BORBOLETA",
+        "syllables": ["BOR", "BO", "LE", "TA"],
+        "pronunciation": "BOR-BO-LE-TA",
+        "meaning": "Inseto colorido que voa",
+        "icon": "🦋",
+        "difficulty": 3
+      },
+      {
+        "word": "TARTARUGA",
+        "syllables": ["TAR", "TA", "RU", "GA"],
+        "pronunciation": "TAR-TA-RU-GA",
+        "meaning": "Réptil com casco",
+        "icon": "🐢",
+        "difficulty": 3
+      }
+    ],
+    "objects": [
+      {
+        "word": "BOLA",
+        "syllables": ["BO", "LA"],
+        "pronunciation": "BO-LA",
+        "meaning": "Objeto redondo para brincar",
+        "icon": "⚽",
+        "difficulty": 1
+      },
+      {
+        "word": "CASA",
+        "syllables": ["CA", "SA"],
+        "pronunciation": "CA-SA",
+        "meaning": "Lugar onde moramos",
+        "icon": "🏠",
+        "difficulty": 1
+      },
+      {
+        "word": "MESA",
+        "syllables": ["ME", "SA"],
+        "pronunciation": "ME-SA",
+        "meaning": "Móvel para comer",
+        "icon": "🪑",
+        "difficulty": 1
+      },
+      {
+        "word": "LIVRO",
+        "syllables": ["LI", "VRO"],
+        "pronunciation": "LI-VRO",
+        "meaning": "Objeto para ler",
+        "icon": "📚",
+        "difficulty": 2
+      },
+      {
+        "word": "BONECA",
+        "syllables": ["BO", "NE", "CA"],
+        "pronunciation": "BO-NE-CA",
+        "meaning": "Brinquedo em forma de pessoa",
+        "icon": "🪆",
+        "difficulty": 2
+      },
+      {
+        "word": "BICICLETA",
+        "syllables": ["BI", "CI", "CLE", "TA"],
+        "pronunciation": "BI-CI-CLE-TA",
+        "meaning": "Veículo de duas rodas",
+        "icon": "🚲",
+        "difficulty": 3
+      }
+    ],
+    "nature": [
+      {
+        "word": "SOL",
+        "syllables": ["SOL"],
+        "pronunciation": "SOL",
+        "meaning": "Estrela que ilumina o dia",
+        "icon": "☀️",
+        "difficulty": 1
+      },
+      {
+        "word": "LUA",
+        "syllables": ["LU", "A"],
+        "pronunciation": "LU-A",
+        "meaning": "Satélite natural da Terra",
+        "icon": "🌙",
+        "difficulty": 1
+      },
+      {
+        "word": "FLOR",
+        "syllables": ["FLOR"],
+        "pronunciation": "FLOR",
+        "meaning": "Parte colorida da planta",
+        "icon": "🌸",
+        "difficulty": 1
+      },
+      {
+        "word": "ÁRVORE",
+        "syllables": ["ÁR", "VO", "RE"],
+        "pronunciation": "ÁR-VO-RE",
+        "meaning": "Planta grande com tronco",
+        "icon": "🌳",
+        "difficulty": 2
+      },
+      {
+        "word": "MONTANHA",
+        "syllables": ["MON", "TA", "NHA"],
+        "pronunciation": "MON-TA-NHA",
+        "meaning": "Elevação natural do terreno",
+        "icon": "🏔️",
+        "difficulty": 3
+      }
+    ]
+  },
+  "rhymes": [
+    {
+      "word1": "GATO",
+      "word2": "PATO",
+      "rhyme_sound": "ATO",
+      "difficulty": 1
+    },
+    {
+      "word1": "CASA",
+      "word2": "MESA",
+      "rhyme_sound": "ASA",
+      "difficulty": 1
+    },
+    {
+      "word1": "BOLA",
+      "word2": "COLA",
+      "rhyme_sound": "OLA",
+      "difficulty": 1
+    },
+    {
+      "word1": "FLOR",
+      "word2": "COR",
+      "rhyme_sound": "OR",
+      "difficulty": 1
+    },
+    {
+      "word1": "BONECA",
+      "word2": "CABEÇA",
+      "rhyme_sound": "ECA",
+      "difficulty": 2
+    },
+    {
+      "word1": "CAVALO",
+      "word2": "REGALO",
+      "rhyme_sound": "ALO",
+      "difficulty": 2
+    }
+  ],
+  "stories": [
+    {
+      "title": "O Gato e o Pato",
+      "difficulty": 1,
+      "sentences": [
+        {
+          "text": "Era uma vez um _____ que vivia perto do lago.",
+          "missing_word": "GATO",
+          "options": ["GATO", "RATO", "PATO"]
+        },
+        {
+          "text": "No lago morava um _____ muito simpático.",
+          "missing_word": "PATO",
+          "options": ["GATO", "PATO", "RATO"]
+        },
+        {
+          "text": "Os dois se tornaram grandes _____.",
+          "missing_word": "AMIGOS",
+          "options": ["AMIGOS", "INIMIGOS", "VIZINHOS"]
+        },
+        {
+          "text": "E viveram felizes para sempre na _____.",
+          "missing_word": "FLORESTA",
+          "options": ["CASA", "FLORESTA", "CIDADE"]
+        }
+      ]
+    },
+    {
+      "title": "A Borboleta Colorida",
+      "difficulty": 2,
+      "sentences": [
+        {
+          "text": "Uma _____ muito colorida voava pelo jardim.",
+          "missing_word": "BORBOLETA",
+          "options": ["BORBOLETA", "ABELHA", "LIBÉLULA"]
+        },
+        {
+          "text": "Ela pousou em uma _____ vermelha.",
+          "missing_word": "FLOR",
+          "options": ["FLOR", "FOLHA", "PEDRA"]
+        },
+        {
+          "text": "A borboleta bebeu o _____ doce da flor.",
+          "missing_word": "NÉCTAR",
+          "options": ["NÉCTAR", "ÁGUA", "MEL"]
+        },
+        {
+          "text": "Depois voou para encontrar outras _____.",
+          "missing_word": "FLORES",
+          "options": ["FLORES", "ÁRVORES", "BORBOLETAS"]
+        }
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "id": "first_game",
+      "name": "Primeira Aventura",
+      "description": "Complete seu primeiro jogo",
+      "icon": "🌟",
+      "points_required": 10
+    },
+    {
+      "id": "memory_master",
+      "name": "Mestre da Memória",
+      "description": "Complete 5 jogos da memória",
+      "icon": "🧠",
+      "points_required": 100
+    },
+    {
+      "id": "word_builder",
+      "name": "Construtor de Palavras",
+      "description": "Monte 10 palavras corretamente",
+      "icon": "🔨",
+      "points_required": 200
+    },
+    {
+      "id": "syllable_expert",
+      "name": "Especialista em Sílabas",
+      "description": "Acerte 20 separações de sílabas",
+      "icon": "👏",
+      "points_required": 300
+    },
+    {
+      "id": "reading_champion",
+      "name": "Campeão da Leitura",
+      "description": "Alcance o nível 10",
+      "icon": "🏆",
+      "points_required": 1000
+    }
+  ],
+  "encouragement_messages": {
+    "success": [
+      "Parabéns! Você conseguiu!",
+      "Muito bem! Continue assim!",
+      "Incrível! Você é um campeão!",
+      "Fantástico! Que inteligente!",
+      "Perfeito! Você está aprendendo muito!",
+      "Excelente! Que orgulho de você!",
+      "Maravilhoso! Você é incrível!",
+      "Sensacional! Continue brilhando!"
+    ],
+    "error": [
+      "Não desista! Tente novamente!",
+      "Quase lá! Você consegue!",
+      "Que tal tentar de novo?",
+      "Não tem problema! Vamos tentar outra vez!",
+      "Você está aprendendo! Continue tentando!",
+      "Cada tentativa te deixa mais esperto!",
+      "Não desanime! Você vai conseguir!",
+      "Tente novamente! Eu acredito em você!"
+    ],
+    "level_up": [
+      "Parabéns! Você subiu de nível!",
+      "Incrível! Novo nível desbloqueado!",
+      "Que evolução! Você está ficando expert!",
+      "Fantástico! Mais um nível conquistado!",
+      "Sensacional! Você está crescendo muito!"
+    ]
+  },
+  "instructions": {
+    "memory": "Clique nas cartas para encontrar os pares de sílabas que formam palavras!",
+    "treasure_hunt": "Explore a floresta e clique nos elementos para encontrar letras escondidas!",
+    "word_builder": "Arraste as sílabas para formar a palavra e ver o animal aparecer!",
+    "tracing": "Use o mouse ou dedo para traçar as letras pontilhadas!",
+    "rhymes": "Escute as palavras e encontre aquelas que rimam!",
+    "storytelling": "Complete a história escolhendo as palavras certas!",
+    "syllable_claps": "Bata palmas para cada sílaba da palavra mostrada!",
+    "themed_words": "Explore o mundo dos animais e aprenda novas palavras!"
+  }
+}
+
